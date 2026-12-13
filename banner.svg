@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a0a12"/><stop offset=".55" stop-color="#8a1c12"/><stop offset="1" stop-color="#c2410c"/></linearGradient>
+<radialGradient id="h"><stop offset="0" stop-color="#fff6d0"/><stop offset=".6" stop-color="#ffd36b"/><stop offset="1" stop-color="#f2a516"/></radialGradient>
+<radialGradient id="h2"><stop offset="0" stop-color="#ffd36b" stop-opacity=".55"/><stop offset="1" stop-color="#ffd36b" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="380" rx="24" fill="url(#g)"/>
+<rect x="0" y="0" width="1200" height="36" rx="0" fill="#f2a516"/>
+<text x="600" y="25" text-anchor="middle" font-family="serif" font-size="18" fill="#3a0a05">॥ श्री राम जय राम जय जय राम ॥</text>
+<circle cx="960" cy="210" r="160" fill="url(#h2)"/>
+<circle cx="960" cy="210" r="100" fill="url(#h)"/>
+<circle cx="960" cy="210" r="112" fill="none" stroke="#ffd36b" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+<path d="M888 196 Q960 120 1032 196" stroke="#7a1a0a" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M888 196 H1032" stroke="#7a1a0a" stroke-width="1.5"/><path d="M960 140 V200" stroke="#7a1a0a" stroke-width="3"/><path d="M960 130 l-7 13 h14Z" fill="#7a1a0a"/>
+<text x="960" y="268" text-anchor="middle" font-family="serif" font-size="58" fill="#7a1a0a">राम</text>
+<text x="70" y="150" font-family="Georgia,serif" font-size="74" font-weight="700" fill="#ffe2a0">Valmiki Ramayana</text>
+<text x="72" y="200" font-family="serif" font-size="32" fill="#fff1d6">श्रीमद् वाल्मीकि रामायण</text>
+<text x="72" y="250" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="#ffe9bd">Seven Kandas · 129 episodes · Sanskrit verses with English</text>
+<text x="72" y="284" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="#ffe9bd">Illustrated scenes · Characters · Places · Glossary</text>
+<g><g transform="translate(90 340)"><path d="M-18 0 Q0 16 18 0 Q0 -4 -18 0Z" fill="#b8641e"/><path d="M0 -3 q-6-9 0-22 q6 13 0 22Z" fill="#ffcf4a"/></g><g transform="translate(210 340)"><path d="M-18 0 Q0 16 18 0 Q0 -4 -18 0Z" fill="#b8641e"/><path d="M0 -3 q-6-9 0-22 q6 13 0 22Z" fill="#ffcf4a"/></g><g transform="translate(330 340)"><path d="M-18 0 Q0 16 18 0 Q0 -4 -18 0Z" fill="#b8641e"/><path d="M0 -3 q-6-9 0-22 q6 13 0 22Z" fill="#ffcf4a"/></g><g transform="translate(450 340)"><path d="M-18 0 Q0 16 18 0 Q0 -4 -18 0Z" fill="#b8641e"/><path d="M0 -3 q-6-9 0-22 q6 13 0 22Z" fill="#ffcf4a"/></g><g transform="translate(570 340)"><path d="M-18 0 Q0 16 18 0 Q0 -4 -18 0Z" fill="#b8641e"/><path d="M0 -3 q-6-9 0-22 q6 13 0 22Z" fill="#ffcf4a"/></g><g transform="translate(690 340)"><path d="M-18 0 Q0 16 18 0 Q0 -4 -18 0Z" fill="#b8641e"/><path d="M0 -3 q-6-9 0-22 q6 13 0 22Z" fill="#ffcf4a"/></g><g transform="translate(810 340)"><path d="M-18 0 Q0 16 18 0 Q0 -4 -18 0Z" fill="#b8641e"/><path d="M0 -3 q-6-9 0-22 q6 13 0 22Z" fill="#ffcf4a"/></g><g transform="translate(930 340)"><path d="M-18 0 Q0 16 18 0 Q0 -4 -18 0Z" fill="#b8641e"/><path d="M0 -3 q-6-9 0-22 q6 13 0 22Z" fill="#ffcf4a"/></g><g transform="translate(1050 340)"><path d="M-18 0 Q0 16 18 0 Q0 -4 -18 0Z" fill="#b8641e"/><path d="M0 -3 q-6-9 0-22 q6 13 0 22Z" fill="#ffcf4a"/></g><g transform="translate(1170 340)"><path d="M-18 0 Q0 16 18 0 Q0 -4 -18 0Z" fill="#b8641e"/><path d="M0 -3 q-6-9 0-22 q6 13 0 22Z" fill="#ffcf4a"/></g></g>
+</svg>
